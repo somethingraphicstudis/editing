@@ -64,7 +64,3 @@ This project is a full-stack-ready Next.js application designed to deliver a sea
 - 🤖 OpenAI API (image generation)
 - 📧 Resend (email delivery system)
 - 📁 File uploads for PRO users
-
----
-
-## 📂 Project Structure
